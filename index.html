@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ian Njau Mbugua | IT Professional & Web Developer</title>
+
+    <meta
+        name="description"
+        content="Portfolio of Ian Njau Mbugua, an IT professional in the making with experience in web development, graphic design, IT support, networking and systems."
+    >
+
+    <meta name="author" content="Ian Njau Mbugua">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <nav class="nav" aria-label="Main navigation">
+
+            <a class="nav__logo" href="#home" aria-label="Ian Njau Mbugua home">
+                IAN<span>MBUGUA.</span>
+            </a>
+
+            <button
+                class="nav__toggle"
+                id="navToggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="navMenu"
+                aria-label="Open menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav__menu" id="navMenu">
+                <li>
+                    <a href="#home" class="nav__link" data-section="home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav__link" data-section="about">About</a>
+                </li>
+
+                <li>
+                    <a href="#skills" class="nav__link" data-section="skills">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#experience" class="nav__link" data-section="experience">Experience</a>
+                </li>
+
+                <li>
+                    <a href="#projects" class="nav__link" data-section="projects">Projects</a>
+                </li>
+
+                <li>
+                    <a href="#services" class="nav__link" data-section="services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="nav__link" data-section="contact">Contact</a>
+                </li>
+
+                <li class="nav__cta-wrap">
+                    <a href="#contact" class="btn btn--sm btn--accent">Let's Talk</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+
+            <div class="hero__grid-overlay" aria-hidden="true"></div>
+
+            <div class="container hero__inner">
+
+                <div class="hero__content reveal">
+
+                    <p class="eyebrow">Hello, I'm</p>
+
+                    <h1 class="hero__name">Ian Njau Mbugua</h1>
+
+                    <p class="hero__role">
+                        IT Professional in the Making · Web Developer · Designer
+                    </p>
+
+                    <h2 class="hero__headline">
+                        Building practical digital solutions through technology,
+                        creativity and problem solving.
+                    </h2>
+
+                    <p class="hero__lede">
+                        I'm an Information Technology student with practical
+                        experience in web development, graphic design, IT support,
+                        networking and systems administration.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#projects" class="btn btn--accent">
+                            View My Work
+                        </a>
+
+                        <a href="#contact" class="btn btn--ghost">
+                            Let's Connect
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero__visual reveal" aria-hidden="true">
+
+                    <svg
+                        viewBox="0 0 480 480"
+                        class="network-graphic"
+                        role="img"
+                        aria-label="Animated network topology graphic"
+                    >
+                        <g class="net-links">
+                            <line x1="240" y1="240" x2="90" y2="120"></line>
+                            <line x1="240" y1="240" x2="380" y2="90"></line>
+                            <line x1="240" y1="240" x2="410" y2="260"></line>
+                            <line x1="240" y1="240" x2="330" y2="400"></line>
+                            <line x1="240" y1="240" x2="110" y2="380"></line>
+                            <line x1="240" y1="240" x2="70" y2="250"></line>
+                            <line x1="90" y1="120" x2="380" y2="90"></line>
+                            <line x1="330" y1="400" x2="110" y2="380"></line>
+                        </g>
+
+                        <g class="net-nodes">
+                            <circle cx="240" cy="240" r="10" class="node node--core"></circle>
+                            <circle cx="90" cy="120" r="6" class="node"></circle>
+                            <circle cx="380" cy="90" r="6" class="node"></circle>
+                            <circle cx="410" cy="260" r="6" class="node"></circle>
+                            <circle cx="330" cy="400" r="6" class="node"></circle>
+                            <circle cx="110" cy="380" r="6" class="node"></circle>
+                            <circle cx="70" cy="250" r="6" class="node"></circle>
+                        </g>
+                    </svg>
+
+                </div>
+
+            </div>
+
+            <a class="scroll-cue" href="#about" aria-label="Scroll to About section">
+                <span></span>
+            </a>
+
+        </section>
+
+        <!-- Value -->
+        <section class="value" aria-label="What I bring">
+
+            <div class="container">
+
+                <div class="value__grid">
+
+                    <article class="value__card reveal">
+                        <span class="value__index">01</span>
+                        <h3>Practical Thinking</h3>
+                        <p>
+                            I focus on solutions that work in real-world environments,
+                            not just theoretical concepts.
+                        </p>
+                    </article>
+
+                    <article class="value__card reveal">
+                        <span class="value__index">02</span>
+                        <h3>Technical Versatility</h3>
+                        <p>
+                            My skills span development, design, networking,
+                            support and systems.
+                        </p>
+                    </article>
+
+                    <article class="value__card reveal">
+                        <span class="value__index">03</span>
+                        <h3>Creative Approach</h3>
+                        <p>
+                            I combine technical knowledge with visual design and
+                            clear communication.
+                        </p>
+                    </article>
+
+                    <article class="value__card reveal">
+                        <span class="value__index">04</span>
+                        <h3>Continuous Growth</h3>
+                        <p>
+                            I actively learn, improve my skills and seek practical
+                            opportunities to grow.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+
+            <div class="container about__grid">
+
+                <div class="about__media reveal">
+
+                    <div class="about__frame">
+                       
+                        <img src="img/ian-profile.png" alt="Ian Njau Mbugua">
+
+                        <div class="about__frame-fallback" aria-hidden="true">
+                            <span>INM</span>
+                        </div>
+
+                    </div>
+
+                    <div class="about__badge">
+                        <span class="about__badge-num">2026</span>
+                        <span class="about__badge-text">Building forward</span>
+                    </div>
+
+                </div>
+
+                <div class="about__content reveal">
+
+                    <p class="eyebrow">About Me</p>
+
+                    <h2 class="section-title">
+                        A multi-disciplinary IT professional in the making.
+                    </h2>
+
+                    <p>
+                        I'm currently pursuing a Diploma in Information Technology
+                        at KCA University, with an expected graduation in November
+                        2026. Alongside my studies, I've built hands-on experience
+                        across web development, graphic design, IT support,
+                        networking and systems administration.
+                    </p>
+
+                    <p>
+                        My objective is straightforward: to keep growing into a
+                        strong performer in my field through practical experience,
+                        self-driven learning, sound execution of the processes I
+                        work within, and genuine teamwork toward shared goals.
+                    </p>
+
+                    <ul class="about__facts">
+                        <li>
+                            <span>Institution</span>
+                            KCA University
+                        </li>
+
+                        <li>
+                            <span>Programme</span>
+                            Diploma in Information Technology
+                        </li>
+
+                        <li>
+                            <span>Graduation</span>
+                            Expected November 2026
+                        </li>
+
+                        <li>
+                            <span>Location</span>
+                            Nairobi, Kenya
+                        </li>
+                    </ul>
+
+                    <a
+                        href="assets/IAN MBUGUA RESUME.pdf"
+                        class="btn btn--outline"
+                        download
+                    >
+                        Download CV
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section class="skills" id="skills">
+
+            <div class="container">
+
+                <p class="eyebrow">What I Know</p>
+
+                <h2 class="section-title">
+                    Technical and creative skills.
+                </h2>
+
+                <p class="section-lede">
+                    A growing technical toolkit built through education,
+                    professional work and hands-on projects.
+                </p>
+
+                <div class="skills__grid">
+
+                    <article class="skill-card reveal">
+                        <h3>Web Development</h3>
+
+                        <div class="tag-list">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CMS Platforms</span>
+                            <span class="tag">Responsive Web Design</span>
+                            <span class="tag">SEO-friendly Websites</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3>Graphic Design</h3>
+
+                        <div class="tag-list">
+                            <span class="tag">CorelDRAW</span>
+                            <span class="tag">Adobe Photoshop</span>
+                            <span class="tag">Photo Editing</span>
+                            <span class="tag">Poster Design</span>
+                            <span class="tag">Business Card Design</span>
+                            <span class="tag">Certificate Design</span>
+                            <span class="tag">Desktop Publishing</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3>IT Support</h3>
+
+                        <div class="tag-list">
+                            <span class="tag">Hardware Troubleshooting</span>
+                            <span class="tag">Software Troubleshooting</span>
+                            <span class="tag">Windows Troubleshooting</span>
+                            <span class="tag">Peripheral Devices</span>
+                            <span class="tag">System Setup</span>
+                            <span class="tag">User Support</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3>Networking</h3>
+
+                        <div class="tag-list">
+                            <span class="tag">LAN Configuration</span>
+                            <span class="tag">WAN Configuration</span>
+                            <span class="tag">Structured Cabling</span>
+                            <span class="tag">Switches</span>
+                            <span class="tag">Routers</span>
+                            <span class="tag">Network Troubleshooting</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3>Systems &amp; Data</h3>
+
+                        <div class="tag-list">
+                            <span class="tag">Windows</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">TrueNAS</span>
+                            <span class="tag">NAS Systems</span>
+                            <span class="tag">Data Backup</span>
+                            <span class="tag">Data Recovery</span>
+                            <span class="tag">Shared Drives</span>
+                            <span class="tag">Database Management</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3>Productivity</h3>
+
+                        <div class="tag-list">
+                            <span class="tag">Microsoft Word</span>
+                            <span class="tag">Microsoft Excel</span>
+                            <span class="tag">Microsoft PowerPoint</span>
+                            <span class="tag">Microsoft Publisher</span>
+                            <span class="tag">Microsoft Access</span>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Experience -->
+        <section class="experience" id="experience">
+
+            <div class="container">
+
+                <p class="eyebrow">Experience</p>
+
+                <h2 class="section-title">
+                    Where I've gained practical experience.
+                </h2>
+
+                <p class="section-lede">
+                    Professional roles and IT attachments that have shaped my
+                    technical and workplace experience.
+                </p>
+
+                <div class="timeline">
+
+                    <article class="timeline__item timeline__item--current reveal">
+
+                        <div class="timeline__marker" aria-hidden="true"></div>
+
+                        <div class="timeline__card">
+
+                            <span class="timeline__date">
+                                May 2025 – Present
+                            </span>
+
+                            <h3 class="timeline__role">
+                                Cyber Attendant / Web Developer
+                            </h3>
+
+                            <p class="timeline__org">
+                                Blitz-Tech Solutions
+                            </p>
+
+                            <p class="timeline__summary">
+                                Current role spanning customer-facing cyber
+                                services and web development, from processing
+                                government e-services to designing and building
+                                responsive websites.
+                            </p>
+
+                            <button
+                                class="timeline__toggle"
+                                type="button"
+                                aria-expanded="false"
+                            >
+                                <span>Show details</span>
+
+                                <svg
+                                    width="14"
+                                    height="14"
+                                    viewBox="0 0 14 14"
+                                    fill="none"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M2 5L7 10L12 5"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </button>
+
+                            <ul class="timeline__details">
+                                <li>Providing customer service in a busy cyber environment</li>
+                                <li>Assisting clients with printing, scanning, photocopying and document editing</li>
+                                <li>Processing eCitizen applications and online government services</li>
+                                <li>Supporting KRA, HELB, NSSF and job application services</li>
+                                <li>Designing posters, business cards, certificates and other digital and print materials</li>
+                                <li>Performing lamination, binding and general cyber operations</li>
+                                <li>Providing basic technical support and troubleshooting computers and devices</li>
+                                <li>Developing and maintaining modern, responsive websites for clients</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                    <article class="timeline__item reveal">
+
+                        <div class="timeline__marker" aria-hidden="true"></div>
+
+                        <div class="timeline__card">
+
+                            <span class="timeline__date">
+                                10 Sep 2024 – 28 Nov 2024
+                            </span>
+
+                            <h3 class="timeline__role">
+                                Attachment — IT &amp; Systems
+                            </h3>
+
+                            <p class="timeline__org">
+                                National Public Health Laboratories Services · Nairobi
+                            </p>
+
+                            <p class="timeline__summary">
+                                Practical systems and networking attachment
+                                covering storage infrastructure, network setup
+                                and helpdesk operations.
+                            </p>
+
+                            <button
+                                class="timeline__toggle"
+                                type="button"
+                                aria-expanded="false"
+                            >
+                                <span>Show details</span>
+
+                                <svg
+                                    width="14"
+                                    height="14"
+                                    viewBox="0 0 14 14"
+                                    fill="none"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M2 5L7 10L12 5"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </button>
+
+                            <ul class="timeline__details">
+                                <li>TrueNAS installation and configuration</li>
+                                <li>NAS implementation and storage support</li>
+                                <li>LAN setup, cabling, switches and routers</li>
+                                <li>Windows and Linux installation and troubleshooting</li>
+                                <li>System backups and data recovery</li>
+                                <li>Managing shared drives and network resources</li>
+                                <li>Basic IT security, antivirus and user permissions</li>
+                                <li>ICT equipment inventory, helpdesk support and user training</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                    <article class="timeline__item reveal">
+
+                        <div class="timeline__marker" aria-hidden="true"></div>
+
+                        <div class="timeline__card">
+
+                            <span class="timeline__date">
+                                31 Jul 2023 – 29 Sep 2023
+                            </span>
+
+                            <h3 class="timeline__role">
+                                Attachment — IT Helpdesk
+                            </h3>
+
+                            <p class="timeline__org">
+                                Posta Kenya · Nairobi
+                            </p>
+
+                            <p class="timeline__summary">
+                                Foundational IT support attachment across
+                                helpdesk, data center support and equipment
+                                maintenance.
+                            </p>
+
+                            <button
+                                class="timeline__toggle"
+                                type="button"
+                                aria-expanded="false"
+                            >
+                                <span>Show details</span>
+
+                                <svg
+                                    width="14"
+                                    height="14"
+                                    viewBox="0 0 14 14"
+                                    fill="none"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M2 5L7 10L12 5"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </button>
+
+                            <ul class="timeline__details">
+                                <li>IT helpdesk and data center support</li>
+                                <li>ICT equipment maintenance, firmware and software updates</li>
+                                <li>Printer and network troubleshooting</li>
+                                <li>Domain management</li>
+                                <li>Windows and Microsoft Office installation</li>
+                                <li>Antivirus installation and software deployment</li>
+                                <li>Data backup, cloud storage and external drive backups</li>
+                                <li>Exposure to Zimbra mail administration</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section class="projects" id="projects">
+
+            <div class="container">
+
+                <p class="eyebrow">Selected Work</p>
+
+                <h2 class="section-title">
+                    Projects I've built.
+                </h2>
+
+                <p class="section-lede">
+                    A selection of websites developed for real businesses.
+                </p>
+
+                <div class="project-list">
+
+                    <article class="project-card reveal">
+
+                        <div class="project-card__preview">
+
+                            <img
+                                src="assets/images/blitztech.jpg"
+                                alt="Blitz-Tech Solutions website preview"
+                                loading="lazy"
+                            >
+
+                            <div class="project-card__preview-fallback" aria-hidden="true">
+                                <span>Blitz-Tech Solutions</span>
+                            </div>
+
+                        </div>
+
+                        <div class="project-card__body">
+
+                            <span class="project-card__index">Project 01</span>
+
+                            <h3>Blitz-Tech Solutions</h3>
+
+                            <p class="project-card__category">
+                                Business · Technology &amp; Cyber Services
+                            </p>
+
+                            <p>
+                                A modern website for a technology and cyber
+                                services business, focused on clear service
+                                presentation, responsive design and professional
+                                branding.
+                            </p>
+
+                            <div class="tag-list tag-list--sm">
+                                <span class="tag">Responsive Design</span>
+                                <span class="tag">Branding</span>
+                                <span class="tag">UX</span>
+                            </div>
+
+                            <div class="project-card__actions">
+                                <a
+                                    href="https://blitztech.co.ke/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn--sm btn--accent"
+                                >
+                                    Live Website
+                                </a>
+
+                                <button
+                                    type="button"
+                                    class="btn btn--sm btn--outline"
+                                    data-open-case="blitztech"
+                                >
+                                    Case Study
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="project-card reveal">
+
+                        <div class="project-card__preview">
+
+                            <img
+                                src="assets/images/classical-boma.png"
+                                alt="Classical Boma Interiors website preview"
+                                loading="lazy"
+                            >
+
+                            <div class="project-card__preview-fallback" aria-hidden="true">
+                                <span>Classical Boma Interiors</span>
+                            </div>
+
+                        </div>
+
+                        <div class="project-card__body">
+
+                            <span class="project-card__index">Project 02</span>
+
+                            <h3>Classical Boma Interiors</h3>
+
+                            <p class="project-card__category">
+                                Business · Interior Design
+                            </p>
+
+                            <p>
+                                A professional website developed for an
+                                interior design business, built around strong
+                                visual presentation and a clear service layout.
+                            </p>
+
+                            <div class="tag-list tag-list--sm">
+                                <span class="tag">Responsive Layout</span>
+                                <span class="tag">Visual Presentation</span>
+                                <span class="tag">UX</span>
+                            </div>
+
+                            <div class="project-card__actions">
+                                <a
+                                    href="https://www.classicalbomainteriors.co.ke/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn--sm btn--accent"
+                                >
+                                    Live Website
+                                </a>
+
+                                <button
+                                    type="button"
+                                    class="btn btn--sm btn--outline"
+                                    data-open-case="boma"
+                                >
+                                    Case Study
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <article class="project-card reveal">
+
+                        <div class="project-card__preview">
+
+                            <img
+                                src="assets/images/crescent-logo.png"
+                                alt="Crescent Interior Solutions website preview"
+                                loading="lazy"
+                            >
+
+                            <div class="project-card__preview-fallback" aria-hidden="true">
+                                <span>Crescent Interior Solutions</span>
+                            </div>
+
+                        </div>
+
+                        <div class="project-card__body">
+
+                            <span class="project-card__index">Project 03</span>
+
+                            <h3>Crescent Interior Solutions</h3>
+
+                            <p class="project-card__category">
+                                Business · Interior Solutions
+                            </p>
+
+                            <p>
+                                A modern website developed for an interior
+                                solutions business, with an emphasis on
+                                responsive design and clear business presentation.
+                            </p>
+
+                            <div class="tag-list tag-list--sm">
+                                <span class="tag">Responsive Design</span>
+                                <span class="tag">Business Presentation</span>
+                                <span class="tag">UX</span>
+                            </div>
+
+                            <div class="project-card__actions">
+                                <a
+                                    href="https://crescentinteriorsolutions.co.ke/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn--sm btn--accent"
+                                >
+                                    Live Website
+                                </a>
+
+                                <button
+                                    type="button"
+                                    class="btn btn--sm btn--outline"
+                                    data-open-case="crescent"
+                                >
+                                    Case Study
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Services -->
+        <section class="services" id="services">
+
+            <div class="container">
+
+                <p class="eyebrow">What I Can Do</p>
+
+                <h2 class="section-title">
+                    Services I can provide.
+                </h2>
+
+                <p class="section-lede">
+                    Technical and creative services built around practical
+                    business and digital needs.
+                </p>
+
+                <div class="services__grid">
+
+                    <article class="service-card reveal">
+                        <h3>Web Development</h3>
+                        <p>
+                            Responsive websites for businesses, organizations
+                            and individuals.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <h3>Graphic Design</h3>
+                        <p>
+                            Posters, business cards, certificates, promotional
+                            materials and digital graphics.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <h3>IT Support</h3>
+                        <p>
+                            Computer troubleshooting, software installation,
+                            system setup and general technical support.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <h3>Networking</h3>
+                        <p>
+                            LAN configuration, structured cabling, switches,
+                            routers and network troubleshooting.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <h3>Data &amp; Systems Support</h3>
+                        <p>
+                            Backup, recovery, NAS systems, shared drives and
+                            basic system administration.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <h3>Cyber / Digital Services</h3>
+                        <p>
+                            Online applications, document processing, printing,
+                            scanning and other digital services.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Why Work With Me -->
+        <section class="why">
+
+            <div class="container">
+
+                <p class="eyebrow">Why Work With Me</p>
+
+                <h2 class="section-title">
+                    What I bring to a team.
+                </h2>
+
+                <p class="section-lede">
+                    A combination of practical experience, curiosity and
+                    willingness to keep learning.
+                </p>
+
+                <div class="why__grid">
+
+                    <article class="why__item reveal">
+                        <h3>Practical Experience</h3>
+                        <p>
+                            I've gained hands-on exposure through professional
+                            work and IT attachments.
+                        </p>
+                    </article>
+
+                    <article class="why__item reveal">
+                        <h3>Multi-disciplinary IT Skills</h3>
+                        <p>
+                            My experience covers development, design, networking,
+                            support and systems.
+                        </p>
+                    </article>
+
+                    <article class="why__item reveal">
+                        <h3>Problem Solver</h3>
+                        <p>
+                            I enjoy troubleshooting technical problems and
+                            finding practical solutions.
+                        </p>
+                    </article>
+
+                    <article class="why__item reveal">
+                        <h3>Continuous Learner</h3>
+                        <p>
+                            I'm continuously developing my technical and creative
+                            abilities.
+                        </p>
+                    </article>
+
+                    <article class="why__item reveal">
+                        <h3>Team Player</h3>
+                        <p>
+                            I value communication, collaboration and contributing
+                            toward shared goals.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Education -->
+        <section class="education">
+
+            <div class="container">
+
+                <p class="eyebrow">Education</p>
+
+                <h2 class="section-title">
+                    Academic background.
+                </h2>
+
+                <div class="education__list">
+
+                    <article class="education__item reveal">
+                        <h3>KCA University</h3>
+                        <p>Diploma in Information Technology</p>
+                        <span class="education__meta">
+                            Expected Graduation: November 2026
+                        </span>
+                    </article>
+
+                    <article class="education__item reveal">
+                        <h3>Kitengela Boys High School</h3>
+                        <p>
+                            Kenya Certificate of Secondary Education
+                        </p>
+                    </article>
+
+                    <article class="education__item reveal">
+                        <h3>GSU Primary School</h3>
+                        <p>
+                            Kenya Certificate of Primary Education
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+
+            <div class="container contact__grid">
+
+                <div class="contact__intro reveal">
+
+                    <p class="eyebrow">Get In Touch</p>
+
+                    <h2 class="section-title">
+                        Let's build something useful.
+                    </h2>
+
+                    <p>
+                        Whether you're looking for a web developer, IT support,
+                        design assistance or someone eager to grow within a
+                        professional team, I'd be glad to hear from you.
+                    </p>
+
+                    <ul class="contact__list">
+
+                        <li>
+                            <span class="contact__label">Phone</span>
+                            <a href="tel:+254740235251">
+                                +254 740 235 251
+                            </a>
+                        </li>
+
+                        <li>
+                            <span class="contact__label">Email</span>
+                            <a href="mailto:mbuguaian484@gmail.com">
+                                mbuguaian484@gmail.com
+                            </a>
+                        </li>
+
+                        <li>
+                            <span class="contact__label">Location</span>
+                            <span>Nairobi, Kenya</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <form
+                    class="contact__form reveal"
+                    id="contactForm"
+                    novalidate
+                >
+
+                    <div class="form-row">
+                        <label for="name">Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <span
+                            class="form-error"
+                            id="nameError"
+                            aria-live="polite"
+                        ></span>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <span
+                            class="form-error"
+                            id="emailError"
+                            aria-live="polite"
+                        ></span>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            required
+                        >
+
+                        <span
+                            class="form-error"
+                            id="subjectError"
+                            aria-live="polite"
+                        ></span>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            required
+                        ></textarea>
+
+                        <span
+                            class="form-error"
+                            id="messageError"
+                            aria-live="polite"
+                        ></span>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn--accent btn--full"
+                    >
+                        Send Message
+                    </button>
+
+                    <p
+                        class="form-status"
+                        id="formStatus"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer__grid">
+
+                <div>
+                    <p class="footer__name">Ian Njau Mbugua</p>
+
+                    <p class="footer__role">
+                        IT Professional in the Making · Web Developer
+                    </p>
+                </div>
+
+                <nav class="footer__links" aria-label="Footer navigation">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <div class="footer__contact">
+                    <a href="mailto:mbuguaian484@gmail.com">
+                        mbuguaian484@gmail.com
+                    </a>
+
+                    <a href="tel:+254740235251">
+                        +254 740 235 251
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer__copy">
+                © <span id="currentYear"></span> Ian Njau Mbugua. All rights reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div
+        class="case-modal"
+        id="caseModal"
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="caseModalTitle"
+    >
+
+        <div
+            class="case-modal__backdrop"
+            data-close-case
+        ></div>
+
+        <div class="case-modal__panel">
+
+            <button
+                type="button"
+                class="case-modal__close"
+                data-close-case
+                aria-label="Close case study"
+            >
+                <span aria-hidden="true">×</span>
+            </button>
+
+            <div
+                class="case-modal__content"
+                id="caseModalContent"
+            ></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
